@@ -1,0 +1,9 @@
+# Normalize text, but force LF for shell/Docker so containers run correctly.
+* text=auto eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+start.sh text eol=lf
+
+# Treat model/data blobs as binary (no EOL conversion, no diff).
+*.pkl binary
+*.h5 binary

@@ -1,0 +1,18 @@
+cookie:
+  expiry_days: 30
+  key: med_ai_secret_key_2024
+  name: med_ai_auth
+credentials:
+  usernames:
+    admin:
+      email: admin@medai.com
+      name: Admin
+      password: $2b$12$TnpmeXDMO.jdk.KCWcnUC.JsevM14z1/9lbHzjfjEkgMlXo9y2xm.
+    testuser:
+      email: testuser@medai.com
+      first_name: Test
+      last_name: User
+      logged_in: false
+      password: $2b$12$rO0A4P9cudbII4FhmxTv9eUkVimRfnF7UqJaHqbVOcPebiiy6FMGu
+      password_hint: myhint
+      roles: null
