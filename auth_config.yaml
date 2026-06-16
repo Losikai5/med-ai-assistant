@@ -1,6 +1,6 @@
 cookie:
   expiry_days: 30
-  key: med_ai_secret_key_2024
+  key: CHANGE_ME_dev_only_set_AUTH_COOKIE_KEY_in_production
   name: med_ai_auth
 credentials:
   usernames:
