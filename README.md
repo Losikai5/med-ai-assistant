@@ -1,3 +1,14 @@
+---
+title: Med AI Assistant
+emoji: 🏥
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+---
+
 # Med-AI — AI Medical Assistant
 
 > ⚠️ **For educational and research purposes only. Not a substitute for professional medical advice.**
